@@ -1,0 +1,19 @@
+{
+  "template": "https://github.com/malcolm-3/malcolm-3-python-package-cookiecutter",
+  "commit": "94b79f759e9c4c18cd7981d250451678d538a2f9",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "author_name": "Malcolm E. Davis",
+      "author_email": "malcolm3davis@gmail.com",
+      "github_username": "malcolm3davis",
+      "project_name": "Malcolm's Path Tools",
+      "project_slug": "path-tools-med",
+      "package_name": "path_tools_med",
+      "project_short_description": "A few path related functions I wish pathlib supported.",
+      "_template": "https://github.com/malcolm-3/malcolm-3-python-package-cookiecutter",
+      "_commit": "94b79f759e9c4c18cd7981d250451678d538a2f9"
+    }
+  },
+  "directory": null
+}
