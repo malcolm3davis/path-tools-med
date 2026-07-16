@@ -1,6 +1,6 @@
 [project]
 name = "path-tools-med"
-version = "0.0.1"
+version = "0.1.0"
 description = "A few path related functions I wish pathlib supported."
 authors = [
     {name = "Malcolm E. Davis", email = "malcolm3davis@gmail.com"},
