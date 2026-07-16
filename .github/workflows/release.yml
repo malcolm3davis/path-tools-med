@@ -26,5 +26,17 @@ jobs:
         run: |
           poetry config pypi-token.pypi ${{ secrets.PYPI_TOKEN }}
           poetry publish --build --no-interaction
+      - uses: actions/configure-pages@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: 3.x
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
       - name: Deploy docs
-        run: poetry run mkdocs gh-deploy --force
+        run: |
+          pip install zensical
+          zensical build --clean
+      - uses: actions/deploy-pages@v5
+        id: deployment
